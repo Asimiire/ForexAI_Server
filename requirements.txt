@@ -1,4 +1,6 @@
 flask
 gunicorn
+requests
 pandas
-numpy
+ta
+python-dotenv
