@@ -31,9 +31,12 @@ def get_market_data(symbol, interval):
 
     data = response.json()
 
+print("TWELVE DATA RESPONSE:")
+print(data)
 
-    if "values" not in data:
-        return None
+
+if "values" not in data:
+    return None
 
 
     df = pd.DataFrame(
